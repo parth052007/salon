@@ -1,0 +1,392 @@
+/* ===========================================
+   ABOUT SECTION
+=========================================== */
+
+.about {
+  width: 100%;
+  background: #080808;
+  padding: 120px 8%;
+  overflow: hidden;
+}
+
+.about-container {
+  max-width: 1400px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 90px;
+  align-items: center;
+}
+
+/* ===========================================
+   LEFT
+=========================================== */
+
+.about-images {
+  position: relative;
+}
+
+.main-image {
+  width: 100%;
+  height: 650px;
+  object-fit: cover;
+
+  border-radius: 30px;
+
+  box-shadow: 0 35px 70px rgba(0,0,0,.45);
+
+  transition: .4s;
+}
+
+.main-image:hover{
+    transform:scale(1.02);
+}
+
+.experience-card{
+
+position:absolute;
+
+bottom:40px;
+
+right:-30px;
+
+width:220px;
+
+padding:28px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.12);
+
+border-radius:24px;
+
+text-align:center;
+
+}
+
+.award-icon{
+
+font-size:40px;
+
+color:#D4AF37;
+
+margin-bottom:18px;
+
+}
+
+.experience-card h2{
+
+font-size:52px;
+
+color:white;
+
+margin-bottom:10px;
+
+font-family:"Playfair Display",serif;
+
+}
+
+.experience-card span{
+
+color:#d8d8d8;
+
+font-size:15px;
+
+line-height:1.5;
+
+}
+
+/* ===========================================
+   RIGHT
+=========================================== */
+
+.about-content{
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+}
+
+.section-tag{
+
+color:#D4AF37;
+
+font-size:14px;
+
+letter-spacing:4px;
+
+font-weight:600;
+
+margin-bottom:18px;
+
+text-transform:uppercase;
+
+}
+
+.about-content h2{
+
+font-size:56px;
+
+line-height:1.2;
+
+color:white;
+
+margin-bottom:28px;
+
+font-family:"Playfair Display",serif;
+
+}
+
+.about-content p{
+
+color:#cfcfcf;
+
+font-size:17px;
+
+line-height:1.9;
+
+margin-bottom:40px;
+
+}
+
+/* ===========================================
+   FEATURES
+=========================================== */
+
+.about-features{
+
+display:flex;
+
+flex-direction:column;
+
+gap:24px;
+
+margin-bottom:45px;
+
+}
+
+.feature{
+
+display:flex;
+
+gap:22px;
+
+align-items:flex-start;
+
+padding:22px;
+
+background:#111;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,.08);
+
+transition:.35s;
+
+}
+
+.feature:hover{
+
+transform:translateX(10px);
+
+border-color:#D4AF37;
+
+}
+
+.feature svg{
+
+font-size:34px;
+
+color:#D4AF37;
+
+min-width:34px;
+
+margin-top:4px;
+
+}
+
+.feature h4{
+
+color:white;
+
+font-size:21px;
+
+margin-bottom:8px;
+
+}
+
+.feature p{
+
+margin:0;
+
+font-size:15px;
+
+line-height:1.7;
+
+color:#bfbfbf;
+
+}
+
+/* ===========================================
+   BUTTON
+=========================================== */
+
+.about-btn{
+
+width:220px;
+
+padding:18px;
+
+border:none;
+
+background:#D4AF37;
+
+border-radius:60px;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.about-btn:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 20px 45px rgba(212,175,55,.35);
+
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media(max-width:1100px){
+
+.about-container{
+
+grid-template-columns:1fr;
+
+gap:70px;
+
+}
+
+.about-content{
+
+text-align:center;
+
+align-items:center;
+
+}
+
+.about-features{
+
+width:100%;
+
+}
+
+.main-image{
+
+height:550px;
+
+}
+
+.experience-card{
+
+right:20px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.about{
+
+padding:90px 6%;
+
+}
+
+.about-content h2{
+
+font-size:42px;
+
+}
+
+.main-image{
+
+height:450px;
+
+}
+
+.feature{
+
+flex-direction:column;
+
+text-align:center;
+
+align-items:center;
+
+}
+
+.about-btn{
+
+width:100%;
+
+}
+
+.experience-card{
+
+position:relative;
+
+right:auto;
+
+bottom:auto;
+
+margin-top:20px;
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.about-content h2{
+
+font-size:34px;
+
+}
+
+.about-content p{
+
+font-size:15px;
+
+}
+
+.main-image{
+
+height:380px;
+
+}
+
+.section-tag{
+
+font-size:12px;
+
+letter-spacing:3px;
+
+}
+
+}
